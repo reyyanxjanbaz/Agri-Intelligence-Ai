@@ -1,0 +1,23 @@
+{
+  "name": "agri-market-intelligence",
+  "version": "1.0.0",
+  "description": "A comprehensive agricultural market intelligence platform powered by AI, providing real-time price predictions, market insights, and personalized advisory through an intelligent chatbot.",
+  "main": "test-api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reyyanxjanbaz/agri-intelligence.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/reyyanxjanbaz/agri-intelligence/issues"
+  },
+  "homepage": "https://github.com/reyyanxjanbaz/agri-intelligence#readme",
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
