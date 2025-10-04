@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { MessageCircle } from "lucide-react";
 
 export default function AIAnalysis({ crop, timeRange }) {
   const [aiRecommendation, setAiRecommendation] = useState("Loading AI insights...");
@@ -27,8 +28,14 @@ export default function AIAnalysis({ crop, timeRange }) {
 
   return (
     <div className="ai-analysis">
-      <h2 className="ai-title">AI Market Analysis</h2>
+      <h2 className="ai-title">
+        <span>AI Market Analysis</span>
+        <MessageCircle size={20} style={{ opacity: 0.7 }} />
+      </h2>
       <p className="ai-text">{aiRecommendation}</p>
+      <div className="ai-footer">
+        <small>💡 Want personalized advice? Ask AgriBot for detailed insights!</small>
+      </div>
     </div>
   );
 }
